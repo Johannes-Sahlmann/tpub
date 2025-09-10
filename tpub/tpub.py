@@ -733,7 +733,7 @@ def tpub_spreadsheet(args=None):
                     ('title', metrics['title'][0])])
         spreadsheet.append(myrow)
 
-    output_fn = 'tess-publications.xls'
+    output_fn = 'tess-publications.xlsx'
     print('Writing {}'.format(output_fn))
     pd.DataFrame(spreadsheet).to_excel(output_fn, index=False)
 
